@@ -22,7 +22,7 @@ cd app && pnpm install
 ## 3. Run migrations
 
 ```bash
-uv run python app/manage.py migrate
+uv run manage.py migrate
 ```
 
 ---
