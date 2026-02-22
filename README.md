@@ -7,19 +7,19 @@
 
 ## Setup
 
-## 1. Install Python Stuff
+### 1. Install Python Stuff
 
 ```bash
 uv sync
 ```
 
-## 2. Install TS Stuff
+### 2. Install TS Stuff
 
 ```bash
 cd app ; pnpm install
 ```
 
-## 3. Run migrations
+### 3. Run migrations
 
 ```bash
 cd app ; uv run manage.py migrate
