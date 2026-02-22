@@ -16,13 +16,13 @@ uv sync
 ## 2. Install TS Stuff
 
 ```bash
-cd app && pnpm install
+cd app ; pnpm install
 ```
 
 ## 3. Run migrations
 
 ```bash
-uv run manage.py migrate
+cd app ; uv run manage.py migrate
 ```
 
 ---
