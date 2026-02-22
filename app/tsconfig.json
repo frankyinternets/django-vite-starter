@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowJs": false,
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "static/*"
+      ]
+    }
+  },
+  "include": [
+    "static/**/*.ts",
+    "vite.config.mts",
+    "vite.config.ts"
+  ]
+}

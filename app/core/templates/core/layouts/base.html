@@ -1,0 +1,15 @@
+{% load django_vite %}
+<!doctype html>
+<html lang="en">
+  <head>
+    {% vite_hmr_client %}
+    {% vite_asset 'static/ts/main.ts' %}
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %} | Site Title{% endblock title %}</title>
+  </head>
+  <body>
+    {% comment %} {% include "core/partials/navbar.html" %} {% endcomment %}
+    {% block content %}{% endblock %}
+  </body>
+</html>

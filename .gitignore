@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+
+# Django
+db.sqlite3
+*.log
+.env
+staticfiles/
+media/
+
+# Vite build output (outDir in vite.config.ts)
+app/assets/
+
+# Mac
+.DS_Store
+
+# Node
+node_modules
+package-lock.json
+
+# Virtual environments
+.venv
+
+# Editor
+.vscode/settings.json
